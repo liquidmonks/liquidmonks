@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://liquidmonks.com">
-  <img src="https://liquidmonks.com/assets/monk-mark.png" alt="Liquid Monks" width="76" height="76" />
+  <img src="./assets/monk-mark.svg" alt="Liquid Monks" width="72" height="72" />
 </a>
 
 # Liquid Monks

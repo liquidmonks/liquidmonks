@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Liquid Monks">
+  <rect x="1" y="1" width="70" height="70" rx="16" fill="#141210" stroke="#292524" stroke-width="2"/>
+  <path d="M36 11c5 7 8 12 8 16a8 8 0 0 1-16 0c0-4 3-9 8-16z" fill="#fbbf24"/>
+  <path d="M36 17c3 4.500 4.500 7.500 4.500 10a4.500 4.500 0 0 1-9 0c0-2.500 1.500-5.500 4.500-10z" fill="#f59e0b"/>
+  <path d="M17 60V40h5v15h9v5zM37 60V40h5.500l5.500 9.500L53.500 40H59v20h-5V49l-4.800 8h-2.400L42 49v11z" fill="#fbbf24"/>
+  <path d="M14 63h44" stroke="#f59e0b" stroke-width="1.500" stroke-linecap="round" opacity=".6"/>
+</svg>
